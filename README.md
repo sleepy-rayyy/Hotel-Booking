@@ -29,7 +29,7 @@ _All officer passwords use PHP `password_hash($password, PASSWORD_BCRYPT)` and a
 
 2. **Step 2 - 6-Digit OTP Generation & Email Dispatch:**
    - A cryptographic 6-digit random code is generated and stored in `users.otp_code` with an expiration timestamp (`users.otp_expires_at`, 2 minutes validity).
-   - The system calls `/api/config/mailer.php` which sends an official HTML maritime clearance email to the officer's email address (`karlljacob8@gmail.com`).
+   - The system calls `/api/config/mailer.php` which sends an official HTML maritime clearance email to the officer's email address (`dordines05gmail.com`).
    - The email includes Philippine Coast Guard (PCG) & DOT regulatory headers, high-priority flag, and expiration countdown.
 
 3. **Step 3 - OTP Verification & Session Issuance:**
